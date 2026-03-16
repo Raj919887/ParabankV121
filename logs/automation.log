@@ -1,0 +1,109 @@
+20:31:14.534 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\myworkspaces\Seleniumwebdriver\ParabankV121\grouping.xml"
+20:31:15.377 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\myworkspaces\Seleniumwebdriver\ParabankV121\grouping.xml
+
+20:31:32.541 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_AccountRegistrationTest  ****
+20:31:36.559 [main] INFO  testCases.TC001_AccountRegistrationTest - * Clicked on Register link *
+20:31:36.605 [main] INFO  testCases.TC001_AccountRegistrationTest - * Providing Customer details *
+20:31:44.708 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Finished TC001_AccountRegistrationTest  ****
+20:31:51.242 [main] INFO  testCases.TC004_CustomerLookupTest.TC002_LoginTest - *** Starting TC004_CustomerLookupTest ***
+20:31:57.109 [main] INFO  testCases.TC004_CustomerLookupTest.TC002_LoginTest - *** Finished TC004_CustomerLookupTest ***
+20:32:03.599 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:32:08.208 [main] INFO  testCases.TC002_LoginTest - *** Finished TC002_LoginTest ***
+20:32:14.697 [main] INFO  testCases.TC003_CustomerCareTest - *** Starting TC003_CustomerCareTest ***
+20:32:20.563 [main] INFO  testCases.TC003_CustomerCareTest - *** Finished TC003_CustomerCareTest ***
+20:33:41.787 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\myworkspaces\Seleniumwebdriver\ParabankV121\grouping.xml"
+20:33:42.550 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\myworkspaces\Seleniumwebdriver\ParabankV121\grouping.xml
+
+20:33:50.633 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_AccountRegistrationTest  ****
+20:33:53.818 [main] INFO  testCases.TC001_AccountRegistrationTest - * Clicked on Register link *
+20:33:53.837 [main] INFO  testCases.TC001_AccountRegistrationTest - * Providing Customer details *
+20:33:59.936 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Finished TC001_AccountRegistrationTest  ****
+20:34:07.867 [main] INFO  testCases.TC004_CustomerLookupTest.TC002_LoginTest - *** Starting TC004_CustomerLookupTest ***
+20:34:14.142 [main] INFO  testCases.TC004_CustomerLookupTest.TC002_LoginTest - *** Finished TC004_CustomerLookupTest ***
+20:34:19.857 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:34:24.885 [main] INFO  testCases.TC002_LoginTest - *** Finished TC002_LoginTest ***
+20:34:30.731 [main] INFO  testCases.TC003_CustomerCareTest - *** Starting TC003_CustomerCareTest ***
+20:34:36.475 [main] INFO  testCases.TC003_CustomerCareTest - *** Finished TC003_CustomerCareTest ***
+20:35:45.083 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\myworkspaces\Seleniumwebdriver\ParabankV121\grouping.xml"
+20:35:46.016 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\myworkspaces\Seleniumwebdriver\ParabankV121\grouping.xml
+
+20:35:53.722 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_AccountRegistrationTest  ****
+20:35:57.027 [main] INFO  testCases.TC001_AccountRegistrationTest - * Clicked on Register link *
+20:35:57.073 [main] INFO  testCases.TC001_AccountRegistrationTest - * Providing Customer details *
+20:36:03.008 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Finished TC001_AccountRegistrationTest  ****
+20:36:09.505 [main] INFO  testCases.TC004_CustomerLookupTest.TC002_LoginTest - *** Starting TC004_CustomerLookupTest ***
+20:36:15.262 [main] INFO  testCases.TC004_CustomerLookupTest.TC002_LoginTest - *** Finished TC004_CustomerLookupTest ***
+20:36:21.202 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:36:26.325 [main] INFO  testCases.TC002_LoginTest - *** Finished TC002_LoginTest ***
+20:36:32.375 [main] INFO  testCases.TC003_CustomerCareTest - *** Starting TC003_CustomerCareTest ***
+20:36:38.413 [main] INFO  testCases.TC003_CustomerCareTest - *** Finished TC003_CustomerCareTest ***
+20:36:55.172 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\myworkspaces\Seleniumwebdriver\ParabankV121\grouping.xml"
+20:36:55.872 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\myworkspaces\Seleniumwebdriver\ParabankV121\grouping.xml
+
+20:37:04.126 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_AccountRegistrationTest  ****
+20:37:06.680 [main] INFO  testCases.TC001_AccountRegistrationTest - * Clicked on Register link *
+20:37:06.708 [main] INFO  testCases.TC001_AccountRegistrationTest - * Providing Customer details *
+20:37:16.820 [main] ERROR testCases.TC001_AccountRegistrationTest - * Test failed... *
+20:37:16.822 [main] DEBUG testCases.TC001_AccountRegistrationTest - * Debug logs... *
+20:37:23.385 [main] INFO  testCases.TC004_CustomerLookupTest.TC002_LoginTest - *** Starting TC004_CustomerLookupTest ***
+20:37:30.125 [main] INFO  testCases.TC004_CustomerLookupTest.TC002_LoginTest - *** Finished TC004_CustomerLookupTest ***
+20:37:35.815 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:37:40.638 [main] INFO  testCases.TC002_LoginTest - *** Finished TC002_LoginTest ***
+20:37:47.408 [main] INFO  testCases.TC003_CustomerCareTest - *** Starting TC003_CustomerCareTest ***
+20:37:52.758 [main] INFO  testCases.TC003_CustomerCareTest - *** Finished TC003_CustomerCareTest ***
+20:39:09.274 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\myworkspaces\Seleniumwebdriver\ParabankV121\grouping.xml"
+20:39:09.912 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\myworkspaces\Seleniumwebdriver\ParabankV121\grouping.xml
+
+20:39:18.470 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_AccountRegistrationTest  ****
+20:39:21.615 [main] INFO  testCases.TC001_AccountRegistrationTest - * Clicked on Register link *
+20:39:21.636 [main] INFO  testCases.TC001_AccountRegistrationTest - * Providing Customer details *
+20:39:27.403 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Finished TC001_AccountRegistrationTest  ****
+20:40:19.192 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\myworkspaces\Seleniumwebdriver\ParabankV121\grouping.xml"
+20:40:19.832 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\myworkspaces\Seleniumwebdriver\ParabankV121\grouping.xml
+
+20:40:31.487 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_AccountRegistrationTest  ****
+20:40:34.684 [main] INFO  testCases.TC001_AccountRegistrationTest - * Clicked on Register link *
+20:40:34.690 [main] INFO  testCases.TC001_AccountRegistrationTest - * Providing Customer details *
+20:40:40.123 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Finished TC001_AccountRegistrationTest  ****
+20:44:11.446 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\myworkspaces\Seleniumwebdriver\ParabankV121\master.xml"
+20:44:19.310 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_AccountRegistrationTest  ****
+20:44:22.315 [main] INFO  testCases.TC001_AccountRegistrationTest - * Clicked on Register link *
+20:44:22.340 [main] INFO  testCases.TC001_AccountRegistrationTest - * Providing Customer details *
+20:44:28.213 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Finished TC001_AccountRegistrationTest  ****
+20:44:33.204 [main] INFO  testCases.TC004_CustomerLookupTest.TC002_LoginTest - *** Starting TC004_CustomerLookupTest ***
+20:44:38.963 [main] INFO  testCases.TC004_CustomerLookupTest.TC002_LoginTest - *** Finished TC004_CustomerLookupTest ***
+20:44:44.280 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+20:44:49.283 [main] INFO  testCases.TC002_LoginTest - *** Finished TC002_LoginTest ***
+20:44:54.616 [main] INFO  testCases.TC003_CustomerCareTest - *** Starting TC003_CustomerCareTest ***
+20:45:00.578 [main] INFO  testCases.TC003_CustomerCareTest - *** Finished TC003_CustomerCareTest ***
+21:55:15.407 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\myworkspaces\Seleniumwebdriver\ParabankV121\master.xml"
+21:55:28.584 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_AccountRegistrationTest  ****
+21:55:32.395 [main] INFO  testCases.TC001_AccountRegistrationTest - * Clicked on Register link *
+21:55:32.411 [main] INFO  testCases.TC001_AccountRegistrationTest - * Providing Customer details *
+21:55:39.461 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Finished TC001_AccountRegistrationTest  ****
+21:55:46.293 [main] INFO  testCases.TC004_CustomerLookupTest.TC002_LoginTest - *** Starting TC004_CustomerLookupTest ***
+21:55:54.333 [main] INFO  testCases.TC004_CustomerLookupTest.TC002_LoginTest - *** Finished TC004_CustomerLookupTest ***
+21:56:00.320 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+21:56:05.383 [main] INFO  testCases.TC002_LoginTest - *** Finished TC002_LoginTest ***
+21:56:11.052 [main] INFO  testCases.TC003_CustomerCareTest - *** Starting TC003_CustomerCareTest ***
+21:56:17.381 [main] INFO  testCases.TC003_CustomerCareTest - *** Finished TC003_CustomerCareTest ***
+22:29:32.194 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\myworkspaces\Seleniumwebdriver\ParabankV121\master.xml"
+22:29:34.102 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\myworkspaces\Seleniumwebdriver\ParabankV121\master.xml
+
+22:29:49.849 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Starting TC001_AccountRegistrationTest  ****
+22:29:53.656 [main] INFO  testCases.TC001_AccountRegistrationTest - * Clicked on Register link *
+22:29:53.681 [main] INFO  testCases.TC001_AccountRegistrationTest - * Providing Customer details *
+22:30:00.932 [main] INFO  testCases.TC001_AccountRegistrationTest - **** Finished TC001_AccountRegistrationTest  ****
+22:30:11.821 [main] INFO  testCases.TC004_CustomerLookupTest.TC002_LoginTest - *** Starting TC004_CustomerLookupTest ***
+22:30:19.036 [main] INFO  testCases.TC004_CustomerLookupTest.TC002_LoginTest - *** Finished TC004_CustomerLookupTest ***
+22:30:27.827 [main] INFO  testCases.TC002_LoginTest - *** Starting TC002_LoginTest ***
+22:30:32.358 [main] INFO  testCases.TC002_LoginTest - *** Finished TC002_LoginTest ***
+22:30:40.182 [main] INFO  testCases.TC003_CustomerCareTest - *** Starting TC003_CustomerCareTest ***
+22:30:46.266 [main] INFO  testCases.TC003_CustomerCareTest - *** Finished TC003_CustomerCareTest ***
